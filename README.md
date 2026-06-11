@@ -9,7 +9,7 @@
 [![Flutter](https://img.shields.io/badge/Flutter-3.41.6-02569B?logo=flutter)](https://flutter.dev)
 [![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?logo=firebase)](https://firebase.google.com)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-green)](https://flutter.dev)
-[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+
 
 > 📱 **[Download latest APK](https://github.com/Abukiya/smart-campus-companion/releases/latest/download/CampusCompanion_v1.0.0.apk)** — Android 5.0+
 
